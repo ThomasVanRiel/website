@@ -36,6 +36,7 @@ export const LINKS: Links = [
 // A project that is not in this list is left out of the page; its own URL keeps working.
 export const PROJECT_ORDER = [
   "joveworks",
+  "misencart",
   "dsmrs",
   "mekasim",
   "vogelwijzer",
